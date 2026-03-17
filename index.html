@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechStore — Catálogo de Productos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="nav-brand">Tech<span>Store</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="index.html" class="active">Catálogo</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="inicio">
+    <div class="hero-tag">✦ Nuevos productos</div>
+    <h1>Tu tech, <em>elevada</em> al siguiente nivel</h1>
+    <p>Explora nuestro catálogo de productos de tecnología seleccionados para estudio, trabajo y gaming.</p>
+  </header>
+
+ 
+  <section class="catalogo" id="catalogo">
+    <div class="catalogo-header">
+      <h2>Todos los productos</h2>
+      <span class="catalogo-count">10 productos</span>
+    </div>
+
+    
+    <div class="productos" id="productos-grid"></div>
+  </section>
+
+
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <div class="modal-icon" id="modal-icono">🛒</div>
+      <h3 id="modal-titulo">¡Producto agregado!</h3>
+      <p id="modal-desc">Tu producto ha sido añadido al carrito correctamente.</p>
+      <button class="btn btn-accent" onclick="cerrarModal()">Continuar comprando</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 TechStore — Proyecto de Ingeniería del Software III</p>
+  </footer>
+
+
+  <script src="js/productos.js"></script>
+  <script src="js/catalogo.js"></script>
+
+</body>
+</html>
